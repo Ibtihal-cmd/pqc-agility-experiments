@@ -1,0 +1,336 @@
+{
+ "rows": [
+  {
+   "id": "U6",
+   "asset": "Campus health-clinic records",
+   "function": "KEX (TLS) + DB link",
+   "current": "ECDHE / RSA-2048",
+   "x": 25,
+   "agility": "A1",
+   "y": 6,
+   "exposure": "Campus",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -27,
+    "2033": -24,
+    "2035": -22,
+    "2040": -17
+   },
+   "start_by": 2004,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 1
+  },
+  {
+   "id": "U5",
+   "asset": "Research data repository",
+   "function": "KEX (TLS) + key wrap",
+   "current": "ECDHE / RSA-OAEP wrap",
+   "x": 20,
+   "agility": "A1",
+   "y": 5,
+   "exposure": "Campus",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -21,
+    "2033": -18,
+    "2035": -16,
+    "2040": -11
+   },
+   "start_by": 2010,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 2
+  },
+  {
+   "id": "U12",
+   "asset": "Encrypted backup archive",
+   "function": "Key wrap (KEM)",
+   "current": "RSA-OAEP key wrap",
+   "x": 15,
+   "agility": "A2",
+   "y": 2,
+   "exposure": "Isolated",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -13,
+    "2033": -10,
+    "2035": -8,
+    "2040": -3
+   },
+   "start_by": 2018,
+   "action": "re-wrap stored keys with ML-KEM-1024 (or AES key wrap under a fresh key)",
+   "rule": "R1",
+   "rank": 3
+  },
+  {
+   "id": "U4",
+   "asset": "Staff remote-access VPN over IKEv2",
+   "function": "KEX+Auth",
+   "current": "DH group 14 / RSA",
+   "x": 10,
+   "agility": "A2",
+   "y": 3,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -9,
+    "2033": -6,
+    "2035": -4,
+    "2040": 1
+   },
+   "start_by": 2022,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 4
+  },
+  {
+   "id": "U1",
+   "asset": "Student information system portal",
+   "function": "KEX+Auth (TLS)",
+   "current": "ECDHE / RSA-2048 cert",
+   "x": 10,
+   "agility": "A3",
+   "y": 1,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -7,
+    "2033": -4,
+    "2035": -2,
+    "2040": 3
+   },
+   "start_by": 2024,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 5
+  },
+  {
+   "id": "U3",
+   "asset": "E-mail (mail transfer and retrieval over TLS)",
+   "function": "KEX (TLS)",
+   "current": "ECDHE / RSA-2048",
+   "x": 7,
+   "agility": "A2",
+   "y": 3,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -6,
+    "2033": -3,
+    "2035": -1,
+    "2040": 4
+   },
+   "start_by": 2025,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 6
+  },
+  {
+   "id": "U10",
+   "asset": "Building IoT (sensors, smart locks)",
+   "function": "KEX+Auth (TLS on microcontrollers)",
+   "current": "ECDHE-ECDSA P-256",
+   "x": 2,
+   "agility": "A0",
+   "y": 8,
+   "exposure": "Campus",
+   "constrained": true,
+   "risk_type": "C",
+   "slack": {
+    "2030": -6,
+    "2033": -3,
+    "2035": -1,
+    "2040": 4
+   },
+   "start_by": 2025,
+   "action": "ML-KEM-512/768 key exchange; pre-shared or KEM-based authentication; replace at hardware refresh",
+   "rule": "R4",
+   "rank": 7
+  },
+  {
+   "id": "U13",
+   "asset": "Fee-payment e-services portal",
+   "function": "KEX+Auth (TLS)",
+   "current": "ECDHE / ECDSA cert",
+   "x": 7,
+   "agility": "A3",
+   "y": 2,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": -5,
+    "2033": -2,
+    "2035": 0,
+    "2040": 5
+   },
+   "start_by": 2026,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 8
+  },
+  {
+   "id": "U7",
+   "asset": "Institutional root CA / PKI",
+   "function": "Signature (CA)",
+   "current": "RSA-4096",
+   "x": 20,
+   "agility": "A1",
+   "y": 6,
+   "exposure": "Isolated",
+   "constrained": false,
+   "risk_type": "A",
+   "slack": {
+    "2030": -2,
+    "2033": 1,
+    "2035": 3,
+    "2040": 8
+   },
+   "start_by": 2029,
+   "action": "SLH-DSA (hash-based) for long-lived signatures; dual signing during overlap",
+   "rule": "R3",
+   "rank": 9
+  },
+  {
+   "id": "U14",
+   "asset": "Server administration over SSH",
+   "function": "KEX+Auth (SSH)",
+   "current": "Curve25519 / Ed25519",
+   "x": 3,
+   "agility": "A3",
+   "y": 1,
+   "exposure": "Campus",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": 0,
+    "2033": 3,
+    "2035": 5,
+    "2040": 10
+   },
+   "start_by": 2031,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 10
+  },
+  {
+   "id": "U8",
+   "asset": "Signed digital diplomas and transcripts",
+   "function": "Signature (documents)",
+   "current": "RSA-2048 PDF signatures",
+   "x": 40,
+   "agility": "A2",
+   "y": 3,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "A",
+   "slack": {
+    "2030": 1,
+    "2033": 4,
+    "2035": 6,
+    "2040": 11
+   },
+   "start_by": 2032,
+   "action": "SLH-DSA (hash-based) for long-lived signatures; dual signing during overlap",
+   "rule": "R3",
+   "rank": 11
+  },
+  {
+   "id": "U2",
+   "asset": "Learning management system",
+   "function": "KEX+Auth (TLS)",
+   "current": "ECDHE / RSA-2048 cert",
+   "x": 2,
+   "agility": "A3",
+   "y": 1,
+   "exposure": "Internet",
+   "constrained": false,
+   "risk_type": "C",
+   "slack": {
+    "2030": 1,
+    "2033": 4,
+    "2035": 6,
+    "2040": 11
+   },
+   "start_by": 2032,
+   "action": "hybrid X25519MLKEM768 now (dual key share); ML-DSA-44 chain when CA ready",
+   "rule": "R1+R2",
+   "rank": 12
+  },
+  {
+   "id": "U9",
+   "asset": "Enterprise Wi-Fi (EAP-TLS)",
+   "function": "Auth (EAP-TLS)",
+   "current": "RSA-2048 certs",
+   "x": 0,
+   "agility": "A2",
+   "y": 3,
+   "exposure": "Campus",
+   "constrained": false,
+   "risk_type": "A",
+   "slack": {
+    "2030": 1,
+    "2033": 4,
+    "2035": 6,
+    "2040": 11
+   },
+   "start_by": 2032,
+   "action": "ML-DSA-44 certificates when the RADIUS/CA stack supports them",
+   "rule": "R2",
+   "rank": 13
+  },
+  {
+   "id": "U11",
+   "asset": "Lab software update signing",
+   "function": "Signature (code)",
+   "current": "RSA-3072",
+   "x": 5,
+   "agility": "A2",
+   "y": 2,
+   "exposure": "Campus",
+   "constrained": false,
+   "risk_type": "A",
+   "slack": {
+    "2030": 2,
+    "2033": 5,
+    "2035": 7,
+    "2040": 12
+   },
+   "start_by": 2033,
+   "action": "ML-DSA-65 dual signature with RSA-3072 during overlap",
+   "rule": "R3",
+   "rank": 14
+  }
+ ],
+ "late": {
+  "2030": 9,
+  "2033": 8,
+  "2035": 7,
+  "2040": 3
+ },
+ "late_if_A2": {
+  "2030": 8,
+  "2033": 7,
+  "2035": 6,
+  "2040": 3
+ },
+ "late_naive": {
+  "2030": 11,
+  "2033": 10,
+  "2035": 9,
+  "2040": 5
+ },
+ "y_from_agility": {
+  "A3": 1,
+  "A2": 2,
+  "A1": 4,
+  "A0": 7
+ }
+}

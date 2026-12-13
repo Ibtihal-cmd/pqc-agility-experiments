@@ -1,0 +1,74 @@
+{
+ "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+ "cases": [
+  {
+   "server_policy": "Hybrid only",
+   "client_policy": "Classical predicted first",
+   "client_groups": "cli_pred_classical.cnf",
+   "cert": "ECDSA-P256",
+   "sent": [
+    246,
+    1436,
+    74
+   ],
+   "received": [
+    99,
+    2336
+   ],
+   "round_trips": 2,
+   "outcome": "connected"
+  },
+  {
+   "server_policy": "Hybrid only",
+   "client_policy": "Hybrid predicted first",
+   "client_groups": "cli_pred_hybrid.cnf",
+   "cert": "ECDSA-P256",
+   "sent": [
+    1430,
+    80
+   ],
+   "received": [
+    2344
+   ],
+   "round_trips": 1,
+   "outcome": "connected"
+  },
+  {
+   "server_policy": "Hybrid only",
+   "client_policy": "Both shares sent",
+   "client_groups": "cli_dual.cnf",
+   "cert": "ECDSA-P256",
+   "sent": [
+    1466,
+    80
+   ],
+   "received": [
+    2343
+   ],
+   "round_trips": 1,
+   "outcome": "connected"
+  },
+  {
+   "server_policy": "Hybrid only",
+   "client_policy": "Classical only",
+   "outcome": "failed",
+   "client_error": "ssl.SSLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)",
+   "server_error": "ssl.SSLError: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1035)"
+  },
+  {
+   "server_policy": "Prefers hybrid, accepts X25519",
+   "client_policy": "Classical only",
+   "client_groups": "cli_classical_only.cnf",
+   "cert": "ECDSA-P256",
+   "sent": [
+    244,
+    80
+   ],
+   "received": [
+    1264
+   ],
+   "round_trips": 1,
+   "outcome": "connected"
+  }
+ ]
+}

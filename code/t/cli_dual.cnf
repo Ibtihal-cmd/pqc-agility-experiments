@@ -1,0 +1,7 @@
+openssl_conf = i
+[i]
+ssl_conf = s
+[s]
+system_default = d
+[d]
+Groups = *X25519MLKEM768:*X25519

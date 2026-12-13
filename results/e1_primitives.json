@@ -1,0 +1,533 @@
+{
+ "meta": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026",
+  "N": 400
+ },
+ "rows": [
+  {
+   "alg": "X25519",
+   "family": "ECDH",
+   "kind": "kex",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 32,
+   "out_bytes": 32,
+   "ops": {
+    "keygen": {
+     "median_us": 33.132999999999996,
+     "q1_us": 32.83525,
+     "q3_us": 38.35325,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 68.4855,
+     "q1_us": 66.824,
+     "q3_us": 70.72625,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 34.723,
+     "q1_us": 34.398250000000004,
+     "q3_us": 35.54775,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ECDH P-256",
+   "family": "ECDH",
+   "kind": "kex",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 65,
+   "out_bytes": 65,
+   "ops": {
+    "keygen": {
+     "median_us": 14.353,
+     "q1_us": 14.15325,
+     "q3_us": 14.55775,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 73.82900000000001,
+     "q1_us": 73.387,
+     "q3_us": 75.914,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 59.177,
+     "q1_us": 58.915000000000006,
+     "q3_us": 61.069500000000005,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "RSA-2048 (OAEP)",
+   "family": "RSA",
+   "kind": "kex",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 256,
+   "out_bytes": 256,
+   "ops": {
+    "keygen": {
+     "median_us": 38869.767,
+     "q1_us": 24594.89125,
+     "q3_us": 63581.523,
+     "n": 40
+    },
+    "encaps": {
+     "median_us": 25.035,
+     "q1_us": 24.4615,
+     "q3_us": 25.188250000000004,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 352.45,
+     "q1_us": 341.07875,
+     "q3_us": 365.52875,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-KEM-768",
+   "family": "ML-KEM",
+   "kind": "kex",
+   "backend": "OSSL",
+   "nist_level": 3,
+   "pk_bytes": 1184,
+   "out_bytes": 1088,
+   "ops": {
+    "keygen": {
+     "median_us": 90.76650000000001,
+     "q1_us": 90.13575,
+     "q3_us": 94.8145,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 21.5565,
+     "q1_us": 21.49925,
+     "q3_us": 22.22675,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 35.26,
+     "q1_us": 35.146,
+     "q3_us": 35.535250000000005,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-KEM-1024",
+   "family": "ML-KEM",
+   "kind": "kex",
+   "backend": "OSSL",
+   "nist_level": 5,
+   "pk_bytes": 1568,
+   "out_bytes": 1568,
+   "ops": {
+    "keygen": {
+     "median_us": 130.356,
+     "q1_us": 126.84799999999998,
+     "q3_us": 133.2505,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 28.671,
+     "q1_us": 28.575499999999998,
+     "q3_us": 29.574749999999998,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 43.195,
+     "q1_us": 41.10675,
+     "q3_us": 43.42975,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-KEM-512",
+   "family": "ML-KEM",
+   "kind": "kex",
+   "backend": "PQC",
+   "nist_level": 1,
+   "pk_bytes": 800,
+   "out_bytes": 768,
+   "ops": {
+    "keygen": {
+     "median_us": 36.789,
+     "q1_us": 36.56775,
+     "q3_us": 37.235,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 47.152,
+     "q1_us": 44.59075,
+     "q3_us": 68.7995,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 63.0155,
+     "q1_us": 60.411,
+     "q3_us": 86.939,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-KEM-768",
+   "family": "ML-KEM",
+   "kind": "kex",
+   "backend": "PQC",
+   "nist_level": 3,
+   "pk_bytes": 1184,
+   "out_bytes": 1088,
+   "ops": {
+    "keygen": {
+     "median_us": 61.7795,
+     "q1_us": 60.299,
+     "q3_us": 63.225,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 70.6305,
+     "q1_us": 69.79,
+     "q3_us": 73.015,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 90.8735,
+     "q1_us": 88.77974999999999,
+     "q3_us": 93.68175000000001,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "HQC-128",
+   "family": "HQC",
+   "kind": "kex",
+   "backend": "PQC",
+   "nist_level": 1,
+   "pk_bytes": 2241,
+   "out_bytes": 4433,
+   "ops": {
+    "keygen": {
+     "median_us": 900.3095000000001,
+     "q1_us": 884.77225,
+     "q3_us": 924.1655,
+     "n": 400
+    },
+    "encaps": {
+     "median_us": 1819.3125,
+     "q1_us": 1772.0615,
+     "q3_us": 1876.7507500000002,
+     "n": 400
+    },
+    "decaps": {
+     "median_us": 2854.2295000000004,
+     "q1_us": 2791.3395,
+     "q3_us": 2924.17625,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "RSA-2048 (PSS)",
+   "family": "RSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 256,
+   "out_bytes": 256,
+   "ops": {
+    "keygen": {
+     "median_us": 53369.811499999996,
+     "q1_us": 38271.842749999996,
+     "q3_us": 71738.1335,
+     "n": 26
+    },
+    "sign": {
+     "median_us": 353.918,
+     "q1_us": 347.40025,
+     "q3_us": 371.08925,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 25.802999999999997,
+     "q1_us": 25.1015,
+     "q3_us": 26.555750000000003,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "RSA-3072 (PSS)",
+   "family": "RSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 384,
+   "out_bytes": 384,
+   "ops": {
+    "keygen": {
+     "median_us": 128933.826,
+     "q1_us": 76732.56575,
+     "q3_us": 221619.342,
+     "n": 26
+    },
+    "sign": {
+     "median_us": 942.8820000000001,
+     "q1_us": 921.133,
+     "q3_us": 963.791,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 47.424,
+     "q1_us": 46.954,
+     "q3_us": 50.489000000000004,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ECDSA P-256",
+   "family": "ECDSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 65,
+   "out_bytes": 64,
+   "ops": {
+    "keygen": {
+     "median_us": 14.239,
+     "q1_us": 14.12925,
+     "q3_us": 14.53125,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 26.695500000000003,
+     "q1_us": 25.962,
+     "q3_us": 27.07725,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 78.837,
+     "q1_us": 76.488,
+     "q3_us": 81.7655,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "Ed25519",
+   "family": "EdDSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": "classical",
+   "pk_bytes": 32,
+   "out_bytes": 64,
+   "ops": {
+    "keygen": {
+     "median_us": 32.745999999999995,
+     "q1_us": 32.598,
+     "q3_us": 33.173500000000004,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 33.0075,
+     "q1_us": 32.8205,
+     "q3_us": 33.954750000000004,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 108.388,
+     "q1_us": 106.68625,
+     "q3_us": 112.17425,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-DSA-44",
+   "family": "ML-DSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": 2,
+   "pk_bytes": 1312,
+   "out_bytes": 2420,
+   "ops": {
+    "keygen": {
+     "median_us": 102.9065,
+     "q1_us": 100.20049999999999,
+     "q3_us": 107.2825,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 450.751,
+     "q1_us": 310.04525,
+     "q3_us": 765.84925,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 111.69800000000001,
+     "q1_us": 110.85725,
+     "q3_us": 115.4265,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-DSA-65",
+   "family": "ML-DSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": 3,
+   "pk_bytes": 1952,
+   "out_bytes": 3309,
+   "ops": {
+    "keygen": {
+     "median_us": 184.2155,
+     "q1_us": 179.78025,
+     "q3_us": 191.15974999999997,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 743.1975,
+     "q1_us": 469.224,
+     "q3_us": 1169.96625,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 176.6605,
+     "q1_us": 172.05425000000002,
+     "q3_us": 184.83675000000002,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-DSA-87",
+   "family": "ML-DSA",
+   "kind": "sig",
+   "backend": "OSSL",
+   "nist_level": 5,
+   "pk_bytes": 2592,
+   "out_bytes": 4627,
+   "ops": {
+    "keygen": {
+     "median_us": 258.57550000000003,
+     "q1_us": 252.32100000000003,
+     "q3_us": 265.82175,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 915.1475,
+     "q1_us": 661.8027500000001,
+     "q3_us": 1464.0595,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 271.3975,
+     "q1_us": 263.475,
+     "q3_us": 280.83425,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "ML-DSA-65",
+   "family": "ML-DSA",
+   "kind": "sig",
+   "backend": "PQC",
+   "nist_level": 3,
+   "pk_bytes": 1952,
+   "out_bytes": 3309,
+   "ops": {
+    "keygen": {
+     "median_us": 248.957,
+     "q1_us": 241.94824999999997,
+     "q3_us": 256.82349999999997,
+     "n": 400
+    },
+    "sign": {
+     "median_us": 9564.773000000001,
+     "q1_us": 9340.673250000002,
+     "q3_us": 9836.34525,
+     "n": 400
+    },
+    "verify": {
+     "median_us": 199.843,
+     "q1_us": 196.09425,
+     "q3_us": 206.83375,
+     "n": 400
+    }
+   }
+  },
+  {
+   "alg": "SLH-DSA-SHA2-128f",
+   "family": "SLH-DSA",
+   "kind": "sig",
+   "backend": "PQC",
+   "nist_level": 1,
+   "pk_bytes": 32,
+   "out_bytes": 17088,
+   "ops": {
+    "keygen": {
+     "median_us": 573.0105000000001,
+     "q1_us": 535.0535,
+     "q3_us": 602.8075,
+     "n": 40
+    },
+    "sign": {
+     "median_us": 14103.166000000001,
+     "q1_us": 13792.570749999999,
+     "q3_us": 14973.55625,
+     "n": 40
+    },
+    "verify": {
+     "median_us": 840.7055,
+     "q1_us": 833.6065,
+     "q3_us": 857.56725,
+     "n": 40
+    }
+   }
+  },
+  {
+   "alg": "SLH-DSA-SHA2-128s",
+   "family": "SLH-DSA",
+   "kind": "sig",
+   "backend": "PQC",
+   "nist_level": 1,
+   "pk_bytes": 32,
+   "out_bytes": 7856,
+   "ops": {
+    "keygen": {
+     "median_us": 38904.522,
+     "q1_us": 38430.6015,
+     "q3_us": 42782.089,
+     "n": 12
+    },
+    "sign": {
+     "median_us": 296507.0375,
+     "q1_us": 289890.07425,
+     "q3_us": 298914.93724999996,
+     "n": 12
+    },
+    "verify": {
+     "median_us": 306.389,
+     "q1_us": 290.62075,
+     "q3_us": 317.18674999999996,
+     "n": 30
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "ECDSA-P256": {
+  "leaf": 455,
+  "intermediate": 424,
+  "root": 422,
+  "sent_chain": 879
+ },
+ "RSA-2048": {
+  "leaf": 852,
+  "intermediate": 821,
+  "root": 818,
+  "sent_chain": 1673
+ },
+ "RSA-3072": {
+  "leaf": 1108,
+  "intermediate": 1077,
+  "root": 1074,
+  "sent_chain": 2185
+ },
+ "ML-DSA-44": {
+  "leaf": 4052,
+  "intermediate": 4021,
+  "root": 4018,
+  "sent_chain": 8073
+ },
+ "ML-DSA-65": {
+  "leaf": 5581,
+  "intermediate": 5550,
+  "root": 5547,
+  "sent_chain": 11131
+ },
+ "ML-DSA-87": {
+  "leaf": 7539,
+  "intermediate": 7508,
+  "root": 7505,
+  "sent_chain": 15047
+ }
+}

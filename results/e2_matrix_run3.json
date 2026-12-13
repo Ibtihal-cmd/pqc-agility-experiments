@@ -1,0 +1,1010 @@
+[
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    1255
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 798.7055,
+  "q1_us": 770.5945,
+  "q3_us": 842.6179999999999,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    2234
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1000.3315,
+  "q1_us": 975.77675,
+  "q3_us": 1044.9247500000001,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    2874
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1814.2865000000002,
+  "q1_us": 1675.4685,
+  "q3_us": 2295.54175,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    10798
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1425.788,
+  "q1_us": 1227.77175,
+  "q3_us": 1678.3737500000002,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    14745
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1906.7705,
+  "q1_us": 1601.7242500000002,
+  "q3_us": 2276.8334999999997,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "X25519",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    244
+   ],
+   [
+    "S",
+    19979
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2579.6009999999997,
+  "q1_us": 2107.5507500000003,
+  "q3_us": 3115.46575,
+  "n": 400
+ },
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    1288
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 881.72,
+  "q1_us": 826.22875,
+  "q3_us": 1022.6927499999999,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    2267
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1158.9705,
+  "q1_us": 1090.54875,
+  "q3_us": 1253.87375,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    2907
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1858.029,
+  "q1_us": 1783.877,
+  "q3_us": 1964.2507500000002,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    10831
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1636.618,
+  "q1_us": 1338.7067499999998,
+  "q3_us": 2021.79075,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    14778
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2338.6755,
+  "q1_us": 1730.331,
+  "q3_us": 3029.8885,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "P-256",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    517
+   ],
+   [
+    "S",
+    20012
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2584.224,
+  "q1_us": 2206.4475,
+  "q3_us": 3357.5077499999998,
+  "n": 400
+ },
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    2343
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1001.3240000000001,
+  "q1_us": 965.02325,
+  "q3_us": 1047.0755000000001,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    3322
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1188.469,
+  "q1_us": 1134.714,
+  "q3_us": 1280.26875,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    3962
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1948.127,
+  "q1_us": 1829.8292499999998,
+  "q3_us": 2059.3650000000002,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    11886
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1530.9144999999999,
+  "q1_us": 1358.3712500000001,
+  "q3_us": 1778.6262499999998,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    15833
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2157.7529999999997,
+  "q1_us": 1718.96575,
+  "q3_us": 2829.45575,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "X25519MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1420
+   ],
+   [
+    "S",
+    21067
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2376.022,
+  "q1_us": 2099.33325,
+  "q3_us": 2838.3965,
+  "n": 400
+ },
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    2376
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1523.0515,
+  "q1_us": 1036.86375,
+  "q3_us": 1643.279,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    3355
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1843.2435,
+  "q1_us": 1233.55975,
+  "q3_us": 1965.1655,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    3995
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1915.029,
+  "q1_us": 1876.13175,
+  "q3_us": 1974.614,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    11919
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1670.5079999999998,
+  "q1_us": 1477.4889999999998,
+  "q3_us": 2024.5030000000002,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    15866
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 3403.0919999999996,
+  "q1_us": 2925.5702499999998,
+  "q3_us": 4063.3469999999998,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "SecP256r1MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1453
+   ],
+   [
+    "S",
+    21100
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 3036.2264999999998,
+  "q1_us": 2433.63125,
+  "q3_us": 3926.8692499999997,
+  "n": 400
+ },
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    2310
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1189.7849999999999,
+  "q1_us": 867.11725,
+  "q3_us": 1257.8139999999999,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    3290
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1487.434,
+  "q1_us": 1396.44075,
+  "q3_us": 1557.0755,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    3930
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2735.2245000000003,
+  "q1_us": 2309.784,
+  "q3_us": 2934.71425,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    11854
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2030.772,
+  "q1_us": 1722.641,
+  "q3_us": 2494.425,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    15801
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2435.7535,
+  "q1_us": 1689.82625,
+  "q3_us": 3101.1375,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "MLKEM768",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1388
+   ],
+   [
+    "S",
+    21035
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 3523.2015,
+  "q1_us": 2578.5665,
+  "q3_us": 4286.30575,
+  "n": 400
+ },
+ {
+  "cert": "ECDSA-P256",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    2791
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 833.721,
+  "q1_us": 806.6575,
+  "q3_us": 899.6329999999999,
+  "n": 400
+ },
+ {
+  "cert": "RSA-2048",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    3770
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1025.499,
+  "q1_us": 997.3227499999999,
+  "q3_us": 1054.54875,
+  "n": 400
+ },
+ {
+  "cert": "RSA-3072",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    4410
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1820.2205,
+  "q1_us": 1681.80575,
+  "q3_us": 2199.2090000000003,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-44",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    12334
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 1821.5880000000002,
+  "q1_us": 1505.691,
+  "q3_us": 2489.4132499999996,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-65",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    16281
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 3216.683,
+  "q1_us": 2445.499,
+  "q3_us": 4022.69075,
+  "n": 400
+ },
+ {
+  "cert": "ML-DSA-87",
+  "groups_conf": "MLKEM1024",
+  "version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "flights": [
+   [
+    "C",
+    1772
+   ],
+   [
+    "S",
+    21515
+   ],
+   [
+    "C",
+    80
+   ],
+   [
+    "S",
+    158
+   ]
+  ],
+  "median_us": 2618.8055,
+  "q1_us": 2265.5544999999997,
+  "q3_us": 3244.77975,
+  "n": 400
+ }
+]

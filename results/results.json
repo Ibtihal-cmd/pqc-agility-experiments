@@ -1,0 +1,1187 @@
+{
+ "e1": {
+  "meta": {
+   "python": "3.13.18",
+   "machine": "x86_64",
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "openssl": "OpenSSL 4.0.2 25 Aug 2026",
+   "N": 400
+  },
+  "rows": [
+   {
+    "alg": "X25519",
+    "family": "ECDH",
+    "kind": "kex",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 32,
+    "out_bytes": 32,
+    "ops": {
+     "keygen": {
+      "median_us": 33.132999999999996,
+      "q1_us": 32.83525,
+      "q3_us": 38.35325,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 68.4855,
+      "q1_us": 66.824,
+      "q3_us": 70.72625,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 34.723,
+      "q1_us": 34.398250000000004,
+      "q3_us": 35.54775,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ECDH P-256",
+    "family": "ECDH",
+    "kind": "kex",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 65,
+    "out_bytes": 65,
+    "ops": {
+     "keygen": {
+      "median_us": 14.353,
+      "q1_us": 14.15325,
+      "q3_us": 14.55775,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 73.82900000000001,
+      "q1_us": 73.387,
+      "q3_us": 75.914,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 59.177,
+      "q1_us": 58.915000000000006,
+      "q3_us": 61.069500000000005,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "RSA-2048 (OAEP)",
+    "family": "RSA",
+    "kind": "kex",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 256,
+    "out_bytes": 256,
+    "ops": {
+     "keygen": {
+      "median_us": 38869.767,
+      "q1_us": 24594.89125,
+      "q3_us": 63581.523,
+      "n": 40
+     },
+     "encaps": {
+      "median_us": 25.035,
+      "q1_us": 24.4615,
+      "q3_us": 25.188250000000004,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 352.45,
+      "q1_us": 341.07875,
+      "q3_us": 365.52875,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-KEM-768",
+    "family": "ML-KEM",
+    "kind": "kex",
+    "backend": "OSSL",
+    "nist_level": 3,
+    "pk_bytes": 1184,
+    "out_bytes": 1088,
+    "ops": {
+     "keygen": {
+      "median_us": 90.76650000000001,
+      "q1_us": 90.13575,
+      "q3_us": 94.8145,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 21.5565,
+      "q1_us": 21.49925,
+      "q3_us": 22.22675,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 35.26,
+      "q1_us": 35.146,
+      "q3_us": 35.535250000000005,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-KEM-1024",
+    "family": "ML-KEM",
+    "kind": "kex",
+    "backend": "OSSL",
+    "nist_level": 5,
+    "pk_bytes": 1568,
+    "out_bytes": 1568,
+    "ops": {
+     "keygen": {
+      "median_us": 130.356,
+      "q1_us": 126.84799999999998,
+      "q3_us": 133.2505,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 28.671,
+      "q1_us": 28.575499999999998,
+      "q3_us": 29.574749999999998,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 43.195,
+      "q1_us": 41.10675,
+      "q3_us": 43.42975,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-KEM-512",
+    "family": "ML-KEM",
+    "kind": "kex",
+    "backend": "PQC",
+    "nist_level": 1,
+    "pk_bytes": 800,
+    "out_bytes": 768,
+    "ops": {
+     "keygen": {
+      "median_us": 36.789,
+      "q1_us": 36.56775,
+      "q3_us": 37.235,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 47.152,
+      "q1_us": 44.59075,
+      "q3_us": 68.7995,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 63.0155,
+      "q1_us": 60.411,
+      "q3_us": 86.939,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-KEM-768",
+    "family": "ML-KEM",
+    "kind": "kex",
+    "backend": "PQC",
+    "nist_level": 3,
+    "pk_bytes": 1184,
+    "out_bytes": 1088,
+    "ops": {
+     "keygen": {
+      "median_us": 61.7795,
+      "q1_us": 60.299,
+      "q3_us": 63.225,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 70.6305,
+      "q1_us": 69.79,
+      "q3_us": 73.015,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 90.8735,
+      "q1_us": 88.77974999999999,
+      "q3_us": 93.68175000000001,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "HQC-128",
+    "family": "HQC",
+    "kind": "kex",
+    "backend": "PQC",
+    "nist_level": 1,
+    "pk_bytes": 2241,
+    "out_bytes": 4433,
+    "ops": {
+     "keygen": {
+      "median_us": 900.3095000000001,
+      "q1_us": 884.77225,
+      "q3_us": 924.1655,
+      "n": 400
+     },
+     "encaps": {
+      "median_us": 1819.3125,
+      "q1_us": 1772.0615,
+      "q3_us": 1876.7507500000002,
+      "n": 400
+     },
+     "decaps": {
+      "median_us": 2854.2295000000004,
+      "q1_us": 2791.3395,
+      "q3_us": 2924.17625,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "RSA-2048 (PSS)",
+    "family": "RSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 256,
+    "out_bytes": 256,
+    "ops": {
+     "keygen": {
+      "median_us": 53369.811499999996,
+      "q1_us": 38271.842749999996,
+      "q3_us": 71738.1335,
+      "n": 26
+     },
+     "sign": {
+      "median_us": 353.918,
+      "q1_us": 347.40025,
+      "q3_us": 371.08925,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 25.802999999999997,
+      "q1_us": 25.1015,
+      "q3_us": 26.555750000000003,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "RSA-3072 (PSS)",
+    "family": "RSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 384,
+    "out_bytes": 384,
+    "ops": {
+     "keygen": {
+      "median_us": 128933.826,
+      "q1_us": 76732.56575,
+      "q3_us": 221619.342,
+      "n": 26
+     },
+     "sign": {
+      "median_us": 942.8820000000001,
+      "q1_us": 921.133,
+      "q3_us": 963.791,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 47.424,
+      "q1_us": 46.954,
+      "q3_us": 50.489000000000004,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ECDSA P-256",
+    "family": "ECDSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 65,
+    "out_bytes": 64,
+    "ops": {
+     "keygen": {
+      "median_us": 14.239,
+      "q1_us": 14.12925,
+      "q3_us": 14.53125,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 26.695500000000003,
+      "q1_us": 25.962,
+      "q3_us": 27.07725,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 78.837,
+      "q1_us": 76.488,
+      "q3_us": 81.7655,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "Ed25519",
+    "family": "EdDSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": "classical",
+    "pk_bytes": 32,
+    "out_bytes": 64,
+    "ops": {
+     "keygen": {
+      "median_us": 32.745999999999995,
+      "q1_us": 32.598,
+      "q3_us": 33.173500000000004,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 33.0075,
+      "q1_us": 32.8205,
+      "q3_us": 33.954750000000004,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 108.388,
+      "q1_us": 106.68625,
+      "q3_us": 112.17425,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-DSA-44",
+    "family": "ML-DSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": 2,
+    "pk_bytes": 1312,
+    "out_bytes": 2420,
+    "ops": {
+     "keygen": {
+      "median_us": 102.9065,
+      "q1_us": 100.20049999999999,
+      "q3_us": 107.2825,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 450.751,
+      "q1_us": 310.04525,
+      "q3_us": 765.84925,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 111.69800000000001,
+      "q1_us": 110.85725,
+      "q3_us": 115.4265,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-DSA-65",
+    "family": "ML-DSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": 3,
+    "pk_bytes": 1952,
+    "out_bytes": 3309,
+    "ops": {
+     "keygen": {
+      "median_us": 184.2155,
+      "q1_us": 179.78025,
+      "q3_us": 191.15974999999997,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 743.1975,
+      "q1_us": 469.224,
+      "q3_us": 1169.96625,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 176.6605,
+      "q1_us": 172.05425000000002,
+      "q3_us": 184.83675000000002,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-DSA-87",
+    "family": "ML-DSA",
+    "kind": "sig",
+    "backend": "OSSL",
+    "nist_level": 5,
+    "pk_bytes": 2592,
+    "out_bytes": 4627,
+    "ops": {
+     "keygen": {
+      "median_us": 258.57550000000003,
+      "q1_us": 252.32100000000003,
+      "q3_us": 265.82175,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 915.1475,
+      "q1_us": 661.8027500000001,
+      "q3_us": 1464.0595,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 271.3975,
+      "q1_us": 263.475,
+      "q3_us": 280.83425,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "ML-DSA-65",
+    "family": "ML-DSA",
+    "kind": "sig",
+    "backend": "PQC",
+    "nist_level": 3,
+    "pk_bytes": 1952,
+    "out_bytes": 3309,
+    "ops": {
+     "keygen": {
+      "median_us": 248.957,
+      "q1_us": 241.94824999999997,
+      "q3_us": 256.82349999999997,
+      "n": 400
+     },
+     "sign": {
+      "median_us": 9564.773000000001,
+      "q1_us": 9340.673250000002,
+      "q3_us": 9836.34525,
+      "n": 400
+     },
+     "verify": {
+      "median_us": 199.843,
+      "q1_us": 196.09425,
+      "q3_us": 206.83375,
+      "n": 400
+     }
+    }
+   },
+   {
+    "alg": "SLH-DSA-SHA2-128f",
+    "family": "SLH-DSA",
+    "kind": "sig",
+    "backend": "PQC",
+    "nist_level": 1,
+    "pk_bytes": 32,
+    "out_bytes": 17088,
+    "ops": {
+     "keygen": {
+      "median_us": 573.0105000000001,
+      "q1_us": 535.0535,
+      "q3_us": 602.8075,
+      "n": 40
+     },
+     "sign": {
+      "median_us": 14103.166000000001,
+      "q1_us": 13792.570749999999,
+      "q3_us": 14973.55625,
+      "n": 40
+     },
+     "verify": {
+      "median_us": 840.7055,
+      "q1_us": 833.6065,
+      "q3_us": 857.56725,
+      "n": 40
+     }
+    }
+   },
+   {
+    "alg": "SLH-DSA-SHA2-128s",
+    "family": "SLH-DSA",
+    "kind": "sig",
+    "backend": "PQC",
+    "nist_level": 1,
+    "pk_bytes": 32,
+    "out_bytes": 7856,
+    "ops": {
+     "keygen": {
+      "median_us": 38904.522,
+      "q1_us": 38430.6015,
+      "q3_us": 42782.089,
+      "n": 12
+     },
+     "sign": {
+      "median_us": 296507.0375,
+      "q1_us": 289890.07425,
+      "q3_us": 298914.93724999996,
+      "n": 12
+     },
+     "verify": {
+      "median_us": 306.389,
+      "q1_us": 290.62075,
+      "q3_us": 317.18674999999996,
+      "n": 30
+     }
+    }
+   }
+  ]
+ },
+ "sign_variance": {
+  "ECDSA P-256": {
+   "median": 27.213,
+   "mean": 29.641874333333334,
+   "cv": 0.31176238229226966,
+   "p99": 54.587,
+   "p99_over_median": 2.005916290008452
+  },
+  "ML-DSA-44": {
+   "median": 435.01300000000003,
+   "mean": 576.4332893333333,
+   "cv": 0.7358685956304851,
+   "p99": 2205.787,
+   "p99_over_median": 5.070623176778624
+  },
+  "ML-DSA-65": {
+   "median": 765.494,
+   "mean": 1050.862509,
+   "cv": 0.8063304928233063,
+   "p99": 4151.771,
+   "p99_over_median": 5.423649303586965
+  },
+  "ML-DSA-87": {
+   "median": 1002.9795,
+   "mean": 1277.0464363333333,
+   "cv": 0.7106161688460868,
+   "p99": 4588.251,
+   "p99_over_median": 4.574620916977865
+  }
+ },
+ "chains": {
+  "ECDSA-P256": {
+   "leaf": 455,
+   "intermediate": 424,
+   "root": 422,
+   "sent_chain": 879
+  },
+  "RSA-2048": {
+   "leaf": 852,
+   "intermediate": 821,
+   "root": 818,
+   "sent_chain": 1673
+  },
+  "RSA-3072": {
+   "leaf": 1108,
+   "intermediate": 1077,
+   "root": 1074,
+   "sent_chain": 2185
+  },
+  "ML-DSA-44": {
+   "leaf": 4052,
+   "intermediate": 4021,
+   "root": 4018,
+   "sent_chain": 8073
+  },
+  "ML-DSA-65": {
+   "leaf": 5581,
+   "intermediate": 5550,
+   "root": 5547,
+   "sent_chain": 11131
+  },
+  "ML-DSA-87": {
+   "leaf": 7539,
+   "intermediate": 7508,
+   "root": 7505,
+   "sent_chain": 15047
+  }
+ },
+ "e2": [
+  {
+   "group": "X25519",
+   "cert": "ECDSA-P256",
+   "ch": 244,
+   "sf": 1254,
+   "cf": 80,
+   "total": 1578,
+   "cpu_ms": 0.86,
+   "sf_segments": 1,
+   "extra_rtt": 0,
+   "bytes_vs_base": 1.0,
+   "t_campus_ms": 41.0,
+   "t_mobile_ms": 202.1,
+   "t_constrained_ms": 1213.5
+  },
+  {
+   "group": "X25519",
+   "cert": "RSA-2048",
+   "ch": 244,
+   "sf": 2234,
+   "cf": 80,
+   "total": 2558,
+   "cpu_ms": 1.05,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 1.62,
+   "t_campus_ms": 41.3,
+   "t_mobile_ms": 203.1,
+   "t_constrained_ms": 1221.5
+  },
+  {
+   "group": "X25519",
+   "cert": "RSA-3072",
+   "ch": 244,
+   "sf": 2874,
+   "cf": 80,
+   "total": 3198,
+   "cpu_ms": 1.81,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.03,
+   "t_campus_ms": 42.1,
+   "t_mobile_ms": 204.4,
+   "t_constrained_ms": 1227.4
+  },
+  {
+   "group": "X25519",
+   "cert": "ML-DSA-44",
+   "ch": 244,
+   "sf": 10798,
+   "cf": 80,
+   "total": 11122,
+   "cpu_ms": 1.7,
+   "sf_segments": 8,
+   "extra_rtt": 0,
+   "bytes_vs_base": 7.05,
+   "t_campus_ms": 42.6,
+   "t_mobile_ms": 210.6,
+   "t_constrained_ms": 1290.7
+  },
+  {
+   "group": "X25519",
+   "cert": "ML-DSA-65",
+   "ch": 244,
+   "sf": 14745,
+   "cf": 80,
+   "total": 15069,
+   "cpu_ms": 2.34,
+   "sf_segments": 11,
+   "extra_rtt": 1,
+   "bytes_vs_base": 9.55,
+   "t_campus_ms": 63.5,
+   "t_mobile_ms": 314.4,
+   "t_constrained_ms": 1922.9
+  },
+  {
+   "group": "X25519",
+   "cert": "ML-DSA-87",
+   "ch": 244,
+   "sf": 19979,
+   "cf": 80,
+   "total": 20303,
+   "cpu_ms": 2.6,
+   "sf_segments": 14,
+   "extra_rtt": 1,
+   "bytes_vs_base": 12.87,
+   "t_campus_ms": 64.2,
+   "t_mobile_ms": 318.8,
+   "t_constrained_ms": 1965.0
+  },
+  {
+   "group": "P-256",
+   "cert": "ECDSA-P256",
+   "ch": 517,
+   "sf": 1289,
+   "cf": 80,
+   "total": 1886,
+   "cpu_ms": 0.94,
+   "sf_segments": 1,
+   "extra_rtt": 0,
+   "bytes_vs_base": 1.2,
+   "t_campus_ms": 41.1,
+   "t_mobile_ms": 202.4,
+   "t_constrained_ms": 1216.0
+  },
+  {
+   "group": "P-256",
+   "cert": "RSA-2048",
+   "ch": 517,
+   "sf": 2267,
+   "cf": 80,
+   "total": 2864,
+   "cpu_ms": 1.16,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 1.81,
+   "t_campus_ms": 41.4,
+   "t_mobile_ms": 203.5,
+   "t_constrained_ms": 1224.1
+  },
+  {
+   "group": "P-256",
+   "cert": "RSA-3072",
+   "ch": 517,
+   "sf": 2907,
+   "cf": 80,
+   "total": 3504,
+   "cpu_ms": 1.86,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.22,
+   "t_campus_ms": 42.1,
+   "t_mobile_ms": 204.7,
+   "t_constrained_ms": 1229.9
+  },
+  {
+   "group": "P-256",
+   "cert": "ML-DSA-44",
+   "ch": 517,
+   "sf": 10831,
+   "cf": 80,
+   "total": 11428,
+   "cpu_ms": 1.64,
+   "sf_segments": 8,
+   "extra_rtt": 0,
+   "bytes_vs_base": 7.24,
+   "t_campus_ms": 42.6,
+   "t_mobile_ms": 210.8,
+   "t_constrained_ms": 1293.1
+  },
+  {
+   "group": "P-256",
+   "cert": "ML-DSA-65",
+   "ch": 517,
+   "sf": 14778,
+   "cf": 80,
+   "total": 15375,
+   "cpu_ms": 2.34,
+   "sf_segments": 11,
+   "extra_rtt": 1,
+   "bytes_vs_base": 9.74,
+   "t_campus_ms": 63.6,
+   "t_mobile_ms": 314.6,
+   "t_constrained_ms": 1925.3
+  },
+  {
+   "group": "P-256",
+   "cert": "ML-DSA-87",
+   "ch": 517,
+   "sf": 20012,
+   "cf": 80,
+   "total": 20609,
+   "cpu_ms": 3.16,
+   "sf_segments": 14,
+   "extra_rtt": 1,
+   "bytes_vs_base": 13.06,
+   "t_campus_ms": 64.8,
+   "t_mobile_ms": 319.6,
+   "t_constrained_ms": 1968.0
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "ch": 1420,
+   "sf": 2344,
+   "cf": 80,
+   "total": 3844,
+   "cpu_ms": 1.03,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.44,
+   "t_campus_ms": 41.3,
+   "t_mobile_ms": 204.1,
+   "t_constrained_ms": 1231.8
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "ch": 1420,
+   "sf": 3322,
+   "cf": 80,
+   "total": 4822,
+   "cpu_ms": 1.19,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.06,
+   "t_campus_ms": 41.6,
+   "t_mobile_ms": 205.0,
+   "t_constrained_ms": 1239.8
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "RSA-3072",
+   "ch": 1420,
+   "sf": 3962,
+   "cf": 80,
+   "total": 5462,
+   "cpu_ms": 1.94,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.46,
+   "t_campus_ms": 42.4,
+   "t_mobile_ms": 206.3,
+   "t_constrained_ms": 1245.6
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "ML-DSA-44",
+   "ch": 1420,
+   "sf": 11886,
+   "cf": 80,
+   "total": 13386,
+   "cpu_ms": 1.63,
+   "sf_segments": 9,
+   "extra_rtt": 0,
+   "bytes_vs_base": 8.48,
+   "t_campus_ms": 42.7,
+   "t_mobile_ms": 212.3,
+   "t_constrained_ms": 1308.7
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "ML-DSA-65",
+   "ch": 1420,
+   "sf": 15833,
+   "cf": 80,
+   "total": 17333,
+   "cpu_ms": 2.16,
+   "sf_segments": 11,
+   "extra_rtt": 1,
+   "bytes_vs_base": 10.98,
+   "t_campus_ms": 63.5,
+   "t_mobile_ms": 316.0,
+   "t_constrained_ms": 1940.8
+  },
+  {
+   "group": "X25519MLKEM768",
+   "cert": "ML-DSA-87",
+   "ch": 1420,
+   "sf": 21067,
+   "cf": 80,
+   "total": 22567,
+   "cpu_ms": 3.16,
+   "sf_segments": 15,
+   "extra_rtt": 1,
+   "bytes_vs_base": 14.3,
+   "t_campus_ms": 65.0,
+   "t_mobile_ms": 321.2,
+   "t_constrained_ms": 1983.7
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "ECDSA-P256",
+   "ch": 1453,
+   "sf": 2377,
+   "cf": 80,
+   "total": 3910,
+   "cpu_ms": 1.12,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.48,
+   "t_campus_ms": 41.4,
+   "t_mobile_ms": 204.2,
+   "t_constrained_ms": 1232.4
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "RSA-2048",
+   "ch": 1453,
+   "sf": 3355,
+   "cf": 80,
+   "total": 4888,
+   "cpu_ms": 1.81,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.1,
+   "t_campus_ms": 42.2,
+   "t_mobile_ms": 205.7,
+   "t_constrained_ms": 1240.9
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "RSA-3072",
+   "ch": 1453,
+   "sf": 3995,
+   "cf": 80,
+   "total": 5528,
+   "cpu_ms": 1.99,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.5,
+   "t_campus_ms": 42.4,
+   "t_mobile_ms": 206.4,
+   "t_constrained_ms": 1246.2
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "ML-DSA-44",
+   "ch": 1453,
+   "sf": 11919,
+   "cf": 80,
+   "total": 13452,
+   "cpu_ms": 1.82,
+   "sf_segments": 9,
+   "extra_rtt": 0,
+   "bytes_vs_base": 8.52,
+   "t_campus_ms": 42.9,
+   "t_mobile_ms": 212.6,
+   "t_constrained_ms": 1309.4
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "ML-DSA-65",
+   "ch": 1453,
+   "sf": 15866,
+   "cf": 80,
+   "total": 17399,
+   "cpu_ms": 2.27,
+   "sf_segments": 11,
+   "extra_rtt": 1,
+   "bytes_vs_base": 11.03,
+   "t_campus_ms": 63.7,
+   "t_mobile_ms": 316.2,
+   "t_constrained_ms": 1941.5
+  },
+  {
+   "group": "SecP256r1MLKEM768",
+   "cert": "ML-DSA-87",
+   "ch": 1453,
+   "sf": 21100,
+   "cf": 80,
+   "total": 22633,
+   "cpu_ms": 3.68,
+   "sf_segments": 15,
+   "extra_rtt": 1,
+   "bytes_vs_base": 14.34,
+   "t_campus_ms": 65.5,
+   "t_mobile_ms": 321.8,
+   "t_constrained_ms": 1984.7
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "ECDSA-P256",
+   "ch": 1388,
+   "sf": 2310,
+   "cf": 80,
+   "total": 3778,
+   "cpu_ms": 1.19,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.39,
+   "t_campus_ms": 41.5,
+   "t_mobile_ms": 204.2,
+   "t_constrained_ms": 1231.4
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "RSA-2048",
+   "ch": 1388,
+   "sf": 3290,
+   "cf": 80,
+   "total": 4758,
+   "cpu_ms": 1.49,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.02,
+   "t_campus_ms": 41.9,
+   "t_mobile_ms": 205.3,
+   "t_constrained_ms": 1239.6
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "RSA-3072",
+   "ch": 1388,
+   "sf": 3930,
+   "cf": 80,
+   "total": 5398,
+   "cpu_ms": 2.55,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.42,
+   "t_campus_ms": 43.0,
+   "t_mobile_ms": 206.9,
+   "t_constrained_ms": 1245.7
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "ML-DSA-44",
+   "ch": 1388,
+   "sf": 11854,
+   "cf": 80,
+   "total": 13322,
+   "cpu_ms": 2.03,
+   "sf_segments": 9,
+   "extra_rtt": 0,
+   "bytes_vs_base": 8.44,
+   "t_campus_ms": 43.1,
+   "t_mobile_ms": 212.7,
+   "t_constrained_ms": 1308.6
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "ML-DSA-65",
+   "ch": 1388,
+   "sf": 15801,
+   "cf": 80,
+   "total": 17269,
+   "cpu_ms": 2.44,
+   "sf_segments": 11,
+   "extra_rtt": 1,
+   "bytes_vs_base": 10.94,
+   "t_campus_ms": 63.8,
+   "t_mobile_ms": 316.3,
+   "t_constrained_ms": 1940.6
+  },
+  {
+   "group": "MLKEM768",
+   "cert": "ML-DSA-87",
+   "ch": 1388,
+   "sf": 21035,
+   "cf": 80,
+   "total": 22503,
+   "cpu_ms": 2.54,
+   "sf_segments": 15,
+   "extra_rtt": 1,
+   "bytes_vs_base": 14.26,
+   "t_campus_ms": 64.3,
+   "t_mobile_ms": 320.5,
+   "t_constrained_ms": 1982.6
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "ECDSA-P256",
+   "ch": 1772,
+   "sf": 2791,
+   "cf": 80,
+   "total": 4643,
+   "cpu_ms": 0.93,
+   "sf_segments": 2,
+   "extra_rtt": 0,
+   "bytes_vs_base": 2.94,
+   "t_campus_ms": 41.3,
+   "t_mobile_ms": 204.6,
+   "t_constrained_ms": 1238.1
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "RSA-2048",
+   "ch": 1772,
+   "sf": 3770,
+   "cf": 80,
+   "total": 5622,
+   "cpu_ms": 1.11,
+   "sf_segments": 3,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.56,
+   "t_campus_ms": 41.6,
+   "t_mobile_ms": 205.6,
+   "t_constrained_ms": 1246.1
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "RSA-3072",
+   "ch": 1772,
+   "sf": 4410,
+   "cf": 80,
+   "total": 6262,
+   "cpu_ms": 1.82,
+   "sf_segments": 4,
+   "extra_rtt": 0,
+   "bytes_vs_base": 3.97,
+   "t_campus_ms": 42.3,
+   "t_mobile_ms": 206.8,
+   "t_constrained_ms": 1251.9
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "ML-DSA-44",
+   "ch": 1772,
+   "sf": 12334,
+   "cf": 80,
+   "total": 14186,
+   "cpu_ms": 1.68,
+   "sf_segments": 9,
+   "extra_rtt": 0,
+   "bytes_vs_base": 8.99,
+   "t_campus_ms": 42.8,
+   "t_mobile_ms": 213.0,
+   "t_constrained_ms": 1315.2
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "ML-DSA-65",
+   "ch": 1772,
+   "sf": 16281,
+   "cf": 80,
+   "total": 18133,
+   "cpu_ms": 1.92,
+   "sf_segments": 12,
+   "extra_rtt": 1,
+   "bytes_vs_base": 11.49,
+   "t_campus_ms": 63.4,
+   "t_mobile_ms": 316.4,
+   "t_constrained_ms": 1947.0
+  },
+  {
+   "group": "MLKEM1024",
+   "cert": "ML-DSA-87",
+   "ch": 1772,
+   "sf": 21515,
+   "cf": 80,
+   "total": 23367,
+   "cpu_ms": 2.62,
+   "sf_segments": 15,
+   "extra_rtt": 1,
+   "bytes_vs_base": 14.81,
+   "t_campus_ms": 64.5,
+   "t_mobile_ms": 321.3,
+   "t_constrained_ms": 1989.6
+  }
+ ],
+ "headline": {
+  "hybrid_kex_extra_bytes": 2266,
+  "hybrid_kex_ratio": 2.4359949302915083,
+  "pq_auth_extra_bytes": 13489,
+  "full_pq_ratio": 10.984157160963244,
+  "share_of_growth_from_auth": 0.8561726436052047,
+  "campus": {
+   "X25519|ECDSA-P256": 41.0,
+   "X25519MLKEM768|ECDSA-P256": 41.3,
+   "X25519MLKEM768|ML-DSA-44": 42.7,
+   "X25519MLKEM768|ML-DSA-65": 63.5,
+   "X25519MLKEM768|ML-DSA-87": 65.0
+  },
+  "mobile": {
+   "X25519|ECDSA-P256": 202.1,
+   "X25519MLKEM768|ECDSA-P256": 204.1,
+   "X25519MLKEM768|ML-DSA-44": 212.3,
+   "X25519MLKEM768|ML-DSA-65": 316.0,
+   "X25519MLKEM768|ML-DSA-87": 321.2
+  },
+  "constrained": {
+   "X25519|ECDSA-P256": 1213.5,
+   "X25519MLKEM768|ECDSA-P256": 1231.8,
+   "X25519MLKEM768|ML-DSA-44": 1308.7,
+   "X25519MLKEM768|ML-DSA-65": 1940.8,
+   "X25519MLKEM768|ML-DSA-87": 1983.7
+  }
+ },
+ "profiles": {
+  "campus": {
+   "rtt_ms": 20,
+   "mbps": 100
+  },
+  "mobile": {
+   "rtt_ms": 100,
+   "mbps": 10
+  },
+  "constrained": {
+   "rtt_ms": 600,
+   "mbps": 1
+  }
+ }
+}

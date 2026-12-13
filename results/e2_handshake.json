@@ -1,0 +1,566 @@
+{
+ "chains": {
+  "ECDSA P-256": {
+   "leaf": 456,
+   "intermediate": 424,
+   "root": 422,
+   "sent_chain": 880
+  },
+  "RSA-2048": {
+   "leaf": 852,
+   "intermediate": 821,
+   "root": 818,
+   "sent_chain": 1673
+  },
+  "RSA-3072": {
+   "leaf": 1108,
+   "intermediate": 1077,
+   "root": 1074,
+   "sent_chain": 2185
+  },
+  "ML-DSA-44": {
+   "leaf": 4052,
+   "intermediate": 4021,
+   "root": 4018,
+   "sent_chain": 8073
+  },
+  "ML-DSA-65": {
+   "leaf": 5581,
+   "intermediate": 5550,
+   "root": 5547,
+   "sent_chain": 11131
+  },
+  "ML-DSA-87": {
+   "leaf": 7539,
+   "intermediate": 7508,
+   "root": 7505,
+   "sent_chain": 15047
+  },
+  "SLH-DSA-128s (est.)": {
+   "leaf": 8208,
+   "intermediate": 8208,
+   "root": 8208,
+   "sent_chain": 16416
+  }
+ },
+ "calibration": {
+  "ECDSA P-256": {
+   "flights": [
+    [
+     "C",
+     1478
+    ],
+    [
+     "S",
+     1257
+    ],
+    [
+     "C",
+     80
+    ],
+    [
+     "S",
+     510
+    ]
+   ],
+   "version": "TLSv1.3",
+   "cipher": "TLS_AES_256_GCM_SHA384"
+  },
+  "RSA-2048": {
+   "flights": [
+    [
+     "C",
+     1478
+    ],
+    [
+     "S",
+     2234
+    ],
+    [
+     "C",
+     80
+    ],
+    [
+     "S",
+     510
+    ]
+   ],
+   "version": "TLSv1.3",
+   "cipher": "TLS_AES_256_GCM_SHA384"
+  }
+ },
+ "CH_BASE": 1442,
+ "SF_BASE": 273,
+ "CF": 80,
+ "pred_rsa_sf": 2234,
+ "configs": [
+  {
+   "group": "X25519",
+   "sig": "ECDSA P-256",
+   "client_hello": 1478,
+   "server_flight": 1279,
+   "client_finished": 80,
+   "total": 2837,
+   "ch_packets": 2,
+   "sf_packets": 1,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519",
+   "sig": "RSA-2048",
+   "client_hello": 1478,
+   "server_flight": 2256,
+   "client_finished": 80,
+   "total": 3814,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519",
+   "sig": "RSA-3072",
+   "client_hello": 1478,
+   "server_flight": 2896,
+   "client_finished": 80,
+   "total": 4454,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519",
+   "sig": "ML-DSA-44",
+   "client_hello": 1478,
+   "server_flight": 10820,
+   "client_finished": 80,
+   "total": 12378,
+   "ch_packets": 2,
+   "sf_packets": 8,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519",
+   "sig": "ML-DSA-65",
+   "client_hello": 1478,
+   "server_flight": 14767,
+   "client_finished": 80,
+   "total": 16325,
+   "ch_packets": 2,
+   "sf_packets": 11,
+   "extra_rtt": 1
+  },
+  {
+   "group": "X25519",
+   "sig": "ML-DSA-87",
+   "client_hello": 1478,
+   "server_flight": 20023,
+   "client_finished": 80,
+   "total": 21581,
+   "ch_packets": 2,
+   "sf_packets": 14,
+   "extra_rtt": 1
+  },
+  {
+   "group": "X25519",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 1478,
+   "server_flight": 24621,
+   "client_finished": 80,
+   "total": 26179,
+   "ch_packets": 2,
+   "sf_packets": 17,
+   "extra_rtt": 1
+  },
+  {
+   "group": "P-256",
+   "sig": "ECDSA P-256",
+   "client_hello": 1511,
+   "server_flight": 1312,
+   "client_finished": 80,
+   "total": 2903,
+   "ch_packets": 2,
+   "sf_packets": 1,
+   "extra_rtt": 0
+  },
+  {
+   "group": "P-256",
+   "sig": "RSA-2048",
+   "client_hello": 1511,
+   "server_flight": 2289,
+   "client_finished": 80,
+   "total": 3880,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "P-256",
+   "sig": "RSA-3072",
+   "client_hello": 1511,
+   "server_flight": 2929,
+   "client_finished": 80,
+   "total": 4520,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "P-256",
+   "sig": "ML-DSA-44",
+   "client_hello": 1511,
+   "server_flight": 10853,
+   "client_finished": 80,
+   "total": 12444,
+   "ch_packets": 2,
+   "sf_packets": 8,
+   "extra_rtt": 0
+  },
+  {
+   "group": "P-256",
+   "sig": "ML-DSA-65",
+   "client_hello": 1511,
+   "server_flight": 14800,
+   "client_finished": 80,
+   "total": 16391,
+   "ch_packets": 2,
+   "sf_packets": 11,
+   "extra_rtt": 1
+  },
+  {
+   "group": "P-256",
+   "sig": "ML-DSA-87",
+   "client_hello": 1511,
+   "server_flight": 20056,
+   "client_finished": 80,
+   "total": 21647,
+   "ch_packets": 2,
+   "sf_packets": 14,
+   "extra_rtt": 1
+  },
+  {
+   "group": "P-256",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 1511,
+   "server_flight": 24654,
+   "client_finished": 80,
+   "total": 26245,
+   "ch_packets": 2,
+   "sf_packets": 17,
+   "extra_rtt": 1
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "ECDSA P-256",
+   "client_hello": 2662,
+   "server_flight": 2367,
+   "client_finished": 80,
+   "total": 5109,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "RSA-2048",
+   "client_hello": 2662,
+   "server_flight": 3344,
+   "client_finished": 80,
+   "total": 6086,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "RSA-3072",
+   "client_hello": 2662,
+   "server_flight": 3984,
+   "client_finished": 80,
+   "total": 6726,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "ML-DSA-44",
+   "client_hello": 2662,
+   "server_flight": 11908,
+   "client_finished": 80,
+   "total": 14650,
+   "ch_packets": 2,
+   "sf_packets": 9,
+   "extra_rtt": 0
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "ML-DSA-65",
+   "client_hello": 2662,
+   "server_flight": 15855,
+   "client_finished": 80,
+   "total": 18597,
+   "ch_packets": 2,
+   "sf_packets": 11,
+   "extra_rtt": 1
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "ML-DSA-87",
+   "client_hello": 2662,
+   "server_flight": 21111,
+   "client_finished": 80,
+   "total": 23853,
+   "ch_packets": 2,
+   "sf_packets": 15,
+   "extra_rtt": 1
+  },
+  {
+   "group": "X25519MLKEM768 (hybrid)",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 2662,
+   "server_flight": 25709,
+   "client_finished": 80,
+   "total": 28451,
+   "ch_packets": 2,
+   "sf_packets": 18,
+   "extra_rtt": 1
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "ECDSA P-256",
+   "client_hello": 2695,
+   "server_flight": 2400,
+   "client_finished": 80,
+   "total": 5175,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "RSA-2048",
+   "client_hello": 2695,
+   "server_flight": 3377,
+   "client_finished": 80,
+   "total": 6152,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "RSA-3072",
+   "client_hello": 2695,
+   "server_flight": 4017,
+   "client_finished": 80,
+   "total": 6792,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "ML-DSA-44",
+   "client_hello": 2695,
+   "server_flight": 11941,
+   "client_finished": 80,
+   "total": 14716,
+   "ch_packets": 2,
+   "sf_packets": 9,
+   "extra_rtt": 0
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "ML-DSA-65",
+   "client_hello": 2695,
+   "server_flight": 15888,
+   "client_finished": 80,
+   "total": 18663,
+   "ch_packets": 2,
+   "sf_packets": 11,
+   "extra_rtt": 1
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "ML-DSA-87",
+   "client_hello": 2695,
+   "server_flight": 21144,
+   "client_finished": 80,
+   "total": 23919,
+   "ch_packets": 2,
+   "sf_packets": 15,
+   "extra_rtt": 1
+  },
+  {
+   "group": "SecP256r1MLKEM768 (hybrid)",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 2695,
+   "server_flight": 25742,
+   "client_finished": 80,
+   "total": 28517,
+   "ch_packets": 2,
+   "sf_packets": 18,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "ECDSA P-256",
+   "client_hello": 2630,
+   "server_flight": 2335,
+   "client_finished": 80,
+   "total": 5045,
+   "ch_packets": 2,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "RSA-2048",
+   "client_hello": 2630,
+   "server_flight": 3312,
+   "client_finished": 80,
+   "total": 6022,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "RSA-3072",
+   "client_hello": 2630,
+   "server_flight": 3952,
+   "client_finished": 80,
+   "total": 6662,
+   "ch_packets": 2,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "ML-DSA-44",
+   "client_hello": 2630,
+   "server_flight": 11876,
+   "client_finished": 80,
+   "total": 14586,
+   "ch_packets": 2,
+   "sf_packets": 9,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "ML-DSA-65",
+   "client_hello": 2630,
+   "server_flight": 15823,
+   "client_finished": 80,
+   "total": 18533,
+   "ch_packets": 2,
+   "sf_packets": 11,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "ML-DSA-87",
+   "client_hello": 2630,
+   "server_flight": 21079,
+   "client_finished": 80,
+   "total": 23789,
+   "ch_packets": 2,
+   "sf_packets": 15,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM768",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 2630,
+   "server_flight": 25677,
+   "client_finished": 80,
+   "total": 28387,
+   "ch_packets": 2,
+   "sf_packets": 18,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "ECDSA P-256",
+   "client_hello": 3014,
+   "server_flight": 2815,
+   "client_finished": 80,
+   "total": 5909,
+   "ch_packets": 3,
+   "sf_packets": 2,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "RSA-2048",
+   "client_hello": 3014,
+   "server_flight": 3792,
+   "client_finished": 80,
+   "total": 6886,
+   "ch_packets": 3,
+   "sf_packets": 3,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "RSA-3072",
+   "client_hello": 3014,
+   "server_flight": 4432,
+   "client_finished": 80,
+   "total": 7526,
+   "ch_packets": 3,
+   "sf_packets": 4,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "ML-DSA-44",
+   "client_hello": 3014,
+   "server_flight": 12356,
+   "client_finished": 80,
+   "total": 15450,
+   "ch_packets": 3,
+   "sf_packets": 9,
+   "extra_rtt": 0
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "ML-DSA-65",
+   "client_hello": 3014,
+   "server_flight": 16303,
+   "client_finished": 80,
+   "total": 19397,
+   "ch_packets": 3,
+   "sf_packets": 12,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "ML-DSA-87",
+   "client_hello": 3014,
+   "server_flight": 21559,
+   "client_finished": 80,
+   "total": 24653,
+   "ch_packets": 3,
+   "sf_packets": 15,
+   "extra_rtt": 1
+  },
+  {
+   "group": "MLKEM1024",
+   "sig": "SLH-DSA-128s (est.)",
+   "client_hello": 3014,
+   "server_flight": 26157,
+   "client_finished": 80,
+   "total": 29251,
+   "ch_packets": 3,
+   "sf_packets": 18,
+   "extra_rtt": 1
+  }
+ ],
+ "hrr": {
+  "first_ch": 1478,
+  "hrr": 100,
+  "second_ch": 2662,
+  "dual_share_ch": 2698
+ }
+}
